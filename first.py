@@ -1,1 +1,1 @@
-print("VVCE Mysore - Jenkins Webhook Test Successful")
+print("VVCE - Automatic Jenkins Build Test 2")
